@@ -120,3 +120,11 @@ footer a {
 .formulario-reserva button:hover {
     background-color: seagreen;
 }
+
+.formulario-reserva input:focus,
+.formulario-reserva select:focus,
+.formulario-reserva textarea:focus,
+.formulario-reserva button:focus {
+    outline: 3px solid green;
+    outline-offset: 3px;
+}

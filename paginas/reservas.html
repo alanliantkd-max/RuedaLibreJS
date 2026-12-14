@@ -57,17 +57,41 @@
 
             <legend>Tus datos</legend>
 
-            <label for="nombre">Nombre completo:</label>
-            <input type="text" id="nombre" name="nombre">
+           <label for="nombre">Nombre completo:</label>
 
-            <label for="documento">Número de documento:</label>
-            <input type="text" id="documento" name="documento">
+                <input type="text"
+                  id="nombre"
+                  name="nombre"
+                  required
+                  minlength="3">
+
+            <label for="documento">Número de documento (6 a 10 dígitos):</label>
+
+               <input type="text"
+                 id="documento"
+                 name="documento"
+                 required
+                 minlength="6"
+                 maxlength="10"
+                 pattern="[0-9]{6,10}"
+                 title="El documento debe contener entre 6 y 10 dígitos">
 
             <label for="correo">Correo electrónico:</label>
-            <input type="email" id="correo" name="correo">
+            <input type="email"
+             id="correo"
+             name="correo"
+             required>
 
-            <label for="celular">Celular:</label>
-            <input type="tel" id="celular" name="celular">
+            <label for="celular">Celular (10 dígitos, comienza por 3):</label>
+
+              <input type="tel"
+              id="celular"
+              name="celular"
+              required
+              minlength="10"
+              maxlength="10"
+              pattern="3[0-9]{9}"
+              title="El celular debe comenzar por 3 y contener 10 dígitos">
 
         </fieldset>
 
@@ -79,38 +103,85 @@
             <legend>Tu alquiler</legend>
 
             <label for="fecha">Fecha del alquiler:</label>
-            <input type="date" id="fecha" name="fecha">
+
+             <input type="date"
+             id="fecha"
+             name="fecha"
+             required
+             min="2026-11-01"
+             max="2026-12-31">
 
             <p>Tipo de bicicleta:</p>
+            
+            <input type="radio"
+            id="urbana"
+            name="bicicleta"
+            value="urbana"
+            required>
 
-            <input type="radio" id="urbana" name="bicicleta" value="urbana">
-            <label for="urbana">Urbana</label>
+             <label for="urbana">Urbana</label>
 
-            <input type="radio" id="montana" name="bicicleta" value="montana">
-            <label for="montana">Montaña</label>
 
-            <input type="radio" id="electrica" name="bicicleta" value="electrica">
-            <label for="electrica">Eléctrica</label>
+             <input type="radio"
+      
+             id="montana"
+      
+             name="bicicleta"
+       
+             value="montana"
+       
+             required>
 
-            <label for="plan">Plan de alquiler:</label>
 
-            <select id="plan" name="plan">
-                <option value="1-hora">1 hora</option>
-                <option value="medio-dia">Medio día (4 horas)</option>
-                <option value="dia-completo">Día completo</option>
-            </select>
+             <label for="montana">Montaña</label>
+
+
+             <input type="radio"
+             id="electrica"
+             name="bicicleta"
+             value="electrica"
+             required>
+
+             <label for="electrica">Eléctrica</label>
+            
+            
+             <label for="plan">Plan de alquiler:</label>
+
+               <select id="plan" name="plan" required>
+
+                 <option value="">Selecciona un plan</option>
+
+                 <option value="1-hora">1 hora</option>
+
+                 <option value="medio-dia">Medio día (4 horas)</option>
+
+                 <option value="dia-completo">Día completo</option>
+                
+                </select>
 
             <label for="cantidad">Cantidad de bicicletas:</label>
-            <input type="number" id="cantidad" name="cantidad">
+
+              <input type="number"
+                 id="cantidad"
+                 name="cantidad"
+                 required
+                 min="1"
+                 max="6"
+                 step="1">
 
             <label for="recorrido">Recorrido guiado:</label>
 
-            <select id="recorrido" name="recorrido">
-                <option value="ninguno">Ninguno</option>
-                <option value="rio-parques">Río y Parques</option>
-                <option value="sabores-barrio">Sabores de Barrio</option>
-                <option value="reto-palmas">Reto Las Palmas</option>
-            </select>
+               <select id="recorrido" name="recorrido">
+
+               <option value="ninguno">Ninguno</option>
+
+               <option value="rio-parques">Río y Parques</option>
+
+               <option value="sabores-barrio">Sabores de Barrio</option>
+
+               <option value="reto-palmas">Reto Las Palmas</option>
+
+               </select>
 
         </fieldset>
 
@@ -121,15 +192,22 @@
 
             <legend>Confirmación</legend>
 
-            <label for="comentarios">Comentarios:</label>
+            <label for="comentarios">Comentarios (máximo 300 caracteres):</label>
 
-            <textarea id="comentarios" name="comentarios" rows="5"></textarea>
+             <textarea id="comentarios"
+              name="comentarios"
+              rows="5"
+              maxlength="300"></textarea>
 
-            <input type="checkbox" id="politicas" name="politicas" value="aceptadas">
+            <input type="checkbox"
+              id="politicas"
+              name="politicas"
+              value="aceptadas"
+              required>
 
-            <label for="politicas">
+              <label for="politicas">
                 Acepto las políticas de alquiler.
-            </label>
+              </label>
 
         </fieldset>
 
