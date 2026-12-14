@@ -45,9 +45,107 @@
 
         <section>
 
+            <section class="formulario-reserva">
+
+    <h2>Formulario de reserva</h2>
+
+    <form action="#" method="post">
+
+        <!-- GRUPO 1: DATOS PERSONALES -->
+
+        <fieldset>
+
+            <legend>Tus datos</legend>
+
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" name="nombre">
+
+            <label for="documento">Número de documento:</label>
+            <input type="text" id="documento" name="documento">
+
+            <label for="correo">Correo electrónico:</label>
+            <input type="email" id="correo" name="correo">
+
+            <label for="celular">Celular:</label>
+            <input type="tel" id="celular" name="celular">
+
+        </fieldset>
+
+
+        <!-- GRUPO 2: INFORMACIÓN DEL ALQUILER -->
+
+        <fieldset>
+
+            <legend>Tu alquiler</legend>
+
+            <label for="fecha">Fecha del alquiler:</label>
+            <input type="date" id="fecha" name="fecha">
+
+            <p>Tipo de bicicleta:</p>
+
+            <input type="radio" id="urbana" name="bicicleta" value="urbana">
+            <label for="urbana">Urbana</label>
+
+            <input type="radio" id="montana" name="bicicleta" value="montana">
+            <label for="montana">Montaña</label>
+
+            <input type="radio" id="electrica" name="bicicleta" value="electrica">
+            <label for="electrica">Eléctrica</label>
+
+            <label for="plan">Plan de alquiler:</label>
+
+            <select id="plan" name="plan">
+                <option value="1-hora">1 hora</option>
+                <option value="medio-dia">Medio día (4 horas)</option>
+                <option value="dia-completo">Día completo</option>
+            </select>
+
+            <label for="cantidad">Cantidad de bicicletas:</label>
+            <input type="number" id="cantidad" name="cantidad">
+
+            <label for="recorrido">Recorrido guiado:</label>
+
+            <select id="recorrido" name="recorrido">
+                <option value="ninguno">Ninguno</option>
+                <option value="rio-parques">Río y Parques</option>
+                <option value="sabores-barrio">Sabores de Barrio</option>
+                <option value="reto-palmas">Reto Las Palmas</option>
+            </select>
+
+        </fieldset>
+
+
+        <!-- GRUPO 3: CONFIRMACIÓN -->
+
+        <fieldset>
+
+            <legend>Confirmación</legend>
+
+            <label for="comentarios">Comentarios:</label>
+
+            <textarea id="comentarios" name="comentarios" rows="5"></textarea>
+
+            <input type="checkbox" id="politicas" name="politicas" value="aceptadas">
+
+            <label for="politicas">
+                Acepto las políticas de alquiler.
+            </label>
+
+        </fieldset>
+
+
+        <button type="submit" name="enviar" value="reserva">
+            Enviar reserva
+        </button>
+
+    </form>
+
+</section>
+
             <h2>Horario de atención</h2>
 
             <dl>
+
 
                 <dt>Lunes a viernes</dt>
                 <dd>7:00 a. m. a 7:00 p. m.</dd>

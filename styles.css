@@ -59,3 +59,64 @@ footer {
 footer a {
     color: white;
 }
+
+.formulario-reserva {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.formulario-reserva fieldset {
+    border: 1px solid gray;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.formulario-reserva legend {
+    font-size: 20px;
+    font-weight: bold;
+    color: darkgreen;
+}
+
+.formulario-reserva label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.formulario-reserva input,
+.formulario-reserva select,
+.formulario-reserva textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.formulario-reserva input[type="radio"],
+.formulario-reserva input[type="checkbox"] {
+    width: auto;
+}
+
+.formulario-reserva input[type="radio"] + label,
+.formulario-reserva input[type="checkbox"] + label {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+.formulario-reserva button {
+    width: 100%;
+    padding: 15px;
+    background-color: darkgreen;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.formulario-reserva button:hover {
+    background-color: seagreen;
+}
