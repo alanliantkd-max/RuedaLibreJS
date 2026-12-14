@@ -1,3 +1,183 @@
+:root {
+
+    /* Colores de la marca */
+
+    --verde-ruta: #1E7A4F;
+    --naranja-pedal: #F39A2B;
+    --azul-noche: #14213D;
+    --crema: #FAF6EF;
+    --gris-asfalto: #5B6470;
+    --blanco: #FFFFFF;
+
+    /* Tipografías */
+
+    --fuente-titulos: 'Montserrat', sans-serif;
+    --fuente-textos: 'Open Sans', sans-serif;
+
+    /* Grosores de las fuentes */
+
+    --peso-normal: 400;
+    --peso-medio: 600;
+    --peso-titulos: 700;
+
+    /* Escala de espaciado */
+
+    --espacio-pequeno: 0.5rem;
+    --espacio-mediano: 1rem;
+    --espacio-grande: 2rem;
+
+}
+
+/* Estilos generales */
+/* Estilos generales */
+
+body {
+    font-family: var(--fuente-textos);
+    font-weight: var(--peso-normal);
+    background-color: var(--crema);
+    color: var(--azul-noche);
+    margin: 0;
+}
+
+/* Tipografía de los títulos */
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--fuente-titulos);
+    font-weight: var(--peso-titulos);
+    color: var(--azul-noche);
+}
+
+/* Textos destacados */
+
+strong {
+    font-weight: var(--peso-medio);
+}
+
+/* Encabezado */
+
+header {
+    background-color: var(--azul-noche);
+    color: var(--blanco);
+    padding: var(--espacio-mediano);
+}
+
+header h1 {
+    color: var(--blanco);
+}
+
+/* Navegación */
+
+nav {
+    background-color: var(--azul-noche);
+}
+
+nav a {
+    color: var(--blanco);
+    font-weight: var(--peso-medio);
+}
+
+/* Contenido principal */
+
+main {
+    padding: var(--espacio-grande);
+}
+
+/* Secciones */
+
+section {
+    margin-bottom: var(--espacio-grande);
+}
+
+/* Artículos */
+
+article {
+    padding: var(--espacio-mediano);
+}
+
+/* Información complementaria */
+
+aside {
+    color: var(--gris-asfalto);
+    padding: var(--espacio-mediano);
+}
+
+/* Enlaces */
+
+main a {
+    color: var(--verde-ruta);
+}
+
+/* Tablas */
+
+thead {
+    background-color: var(--verde-ruta);
+    color: var(--blanco);
+}
+
+tbody th {
+    background-color: var(--crema);
+}
+
+th, td {
+    border: 1px solid var(--gris-asfalto);
+    padding: var(--espacio-pequeno);
+}
+
+/* Formulario */
+
+input, select, textarea, button {
+    font-family: var(--fuente-textos);
+}
+
+.formulario-reserva legend {
+    color: var(--verde-ruta);
+    font-weight: var(--peso-medio);
+}
+
+.formulario-reserva fieldset {
+    border-color: var(--gris-asfalto);
+}
+
+.formulario-reserva input,
+.formulario-reserva select,
+.formulario-reserva textarea {
+    background-color: var(--blanco);
+    color: var(--azul-noche);
+    border-color: var(--gris-asfalto);
+}
+
+/* Botones principales */
+
+.formulario-reserva button {
+    background-color: var(--verde-ruta);
+    color: var(--blanco);
+    font-weight: var(--peso-medio);
+    padding: var(--espacio-mediano);
+}
+
+.formulario-reserva button:hover {
+    background-color: var(--azul-noche);
+}
+
+/* Botones secundarios */
+
+.boton-secundario {
+    background-color: var(--naranja-pedal);
+    color: var(--azul-noche);
+}
+
+/* Pie de página */
+
+footer {
+    background-color: var(--azul-noche);
+    color: var(--blanco);
+    padding: var(--espacio-mediano);
+}
+
+footer a {
+    color: var(--blanco);
+}
+
 table {
     width: 100%;
     border-collapse: collapse;
