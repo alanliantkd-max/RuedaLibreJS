@@ -27,13 +27,21 @@
 
     <h1>Tarifas y recorridos</h1>
 
-    <nav>
-    <ul>
-        <li><a href="../index.html">Inicio</a></li>
-        <li><a href="tarifas.html">Tarifas y rutas</a></li>
-        <li><a href="reservas.html">Reservas</a></li>
+    <nav aria-label="Navegación principal">
+    <ul id="menu">
+        <li>
+            <a href="../index.html">Inicio</a>
+        </li>
+
+        <li>
+            <a href="tarifas.html" class="activo" aria-current="page">Tarifas y rutas</a>
+        </li>
+
+        <li>
+            <a href="reservas.html">Reservas</a>
+        </li>
     </ul>
-     </nav>
+</nav>
 
 </header>
 
@@ -137,7 +145,9 @@
 
     </table>
     
-    <a href="reservas.html">Reservar ahora</a>
+    <a href="reservas.html" class="boton-reserva">
+    Reservar un recorrido guiado
+     </a>
 
 </section>
 

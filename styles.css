@@ -31,6 +31,168 @@
 /* Estilos generales */
 /* Estilos generales */
 
+/* =========================
+   MENÚ DE NAVEGACIÓN
+========================= */
+
+#menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--espacio-mediano);
+    list-style: none;
+    padding: var(--espacio-mediano);
+    margin: 0;
+}
+
+#menu a {
+    display: inline-block;
+    color: var(--blanco);
+    background-color: var(--azul-noche);
+    text-decoration: none;
+    font-weight: var(--peso-medio);
+    padding: var(--espacio-pequeno) var(--espacio-mediano);
+    border-radius: 5px;
+}
+
+/* Página actual */
+
+#menu a.activo {
+    background-color: var(--naranja-pedal);
+    color: var(--azul-noche);
+    text-decoration: underline;
+}
+
+/* Cuando pasa el mouse */
+
+#menu a:hover {
+    background-color: var(--crema);
+    color: var(--azul-noche);
+    text-decoration: underline;
+}
+
+/* Cuando se selecciona con el teclado */
+
+#menu a:focus {
+    background-color: var(--crema);
+    color: var(--azul-noche);
+    outline: 3px solid var(--blanco);
+    outline-offset: 3px;
+}
+
+/* =========================
+   BOTONES DE RESERVA
+========================= */
+
+.boton-reserva {
+    display: inline-block;
+    background-color: var(--verde-ruta);
+    color: var(--blanco);
+    font-weight: var(--peso-medio);
+    text-decoration: none;
+    padding: var(--espacio-mediano);
+    border-radius: 5px;
+}
+
+/* Estado hover */
+
+.boton-reserva:hover {
+    background-color: var(--naranja-pedal);
+    color: var(--azul-noche);
+}
+
+/* Estado focus */
+
+.boton-reserva:focus {
+    background-color: var(--verde-ruta);
+    color: var(--blanco);
+    outline: 3px solid var(--azul-noche);
+    outline-offset: 4px;
+}
+
+/* =========================
+   CAMPOS DEL FORMULARIO
+========================= */
+
+.formulario-reserva input,
+.formulario-reserva select,
+.formulario-reserva textarea {
+    font-family: var(--fuente-textos);
+    background-color: var(--blanco);
+    color: var(--azul-noche);
+    border: 1px solid var(--gris-asfalto);
+    border-radius: 5px;
+}
+
+/* Estado hover */
+
+.formulario-reserva input:hover,
+.formulario-reserva select:hover,
+.formulario-reserva textarea:hover {
+    border-color: var(--verde-ruta);
+}
+
+/* Estado focus */
+
+.formulario-reserva input:focus,
+.formulario-reserva select:focus,
+.formulario-reserva textarea:focus {
+    outline: 3px solid var(--verde-ruta);
+    outline-offset: 3px;
+    border-color: var(--verde-ruta);
+}
+
+/* Radio y checkbox */
+
+.formulario-reserva input[type="radio"],
+.formulario-reserva input[type="checkbox"] {
+    accent-color: var(--verde-ruta);
+}
+
+/* Botón de enviar formulario */
+
+.formulario-reserva button {
+    background-color: var(--verde-ruta);
+    color: var(--blanco);
+    font-weight: var(--peso-medio);
+    padding: var(--espacio-mediano);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.formulario-reserva button:hover {
+    background-color: var(--naranja-pedal);
+    color: var(--azul-noche);
+}
+
+.formulario-reserva button:focus {
+    outline: 3px solid var(--azul-noche);
+    outline-offset: 4px;
+}
+
+/* Enlaces generales */
+
+main a:not(.boton-reserva):hover {
+    color: var(--azul-noche);
+    text-decoration: underline;
+}
+
+main a:focus-visible {
+    outline: 3px solid var(--azul-noche);
+    outline-offset: 3px;
+}
+
+footer a:hover {
+    color: var(--blanco);
+    text-decoration: underline;
+}
+
+footer a:focus-visible {
+    outline: 3px solid var(--blanco);
+    outline-offset: 3px;
+}
+
 body {
     font-family: var(--fuente-textos);
     font-weight: var(--peso-normal);
