@@ -35,6 +35,10 @@
    MENÚ DE NAVEGACIÓN
 ========================= */
 
+* {
+    box-sizing: border-box;
+}
+
 #menu {
     display: flex;
     flex-wrap: wrap;
@@ -171,6 +175,18 @@
     outline-offset: 4px;
 }
 
+.portada {
+    min-height: 50vh;
+    padding: var(--espacio-grande);
+    text-align: center;
+}
+
+.portada img {
+    width: 100%;
+    max-width: 37.5rem;
+    height: auto;
+}
+
 /* Enlaces generales */
 
 main a:not(.boton-reserva):hover {
@@ -241,6 +257,9 @@ nav a {
 /* Contenido principal */
 
 main {
+    width: 100%;
+    max-width: 75rem;
+    margin: 0 auto;
     padding: var(--espacio-grande);
 }
 
@@ -253,7 +272,26 @@ section {
 /* Artículos */
 
 article {
+    width: 100%;
+    max-width: 40rem;
+
+    background-color: var(--blanco);
+
     padding: var(--espacio-mediano);
+    margin: 0 auto var(--espacio-grande);
+
+    border: 1px solid var(--gris-asfalto);
+    border-radius: var(--espacio-pequeno);
+}
+
+article img {
+    display: block;
+    width: 100%;
+    height: auto;
+
+    border-radius: var(--espacio-pequeno);
+
+    margin-top: var(--espacio-mediano);
 }
 
 /* Información complementaria */
@@ -343,28 +381,32 @@ footer a {
 table {
     width: 100%;
     border-collapse: collapse;
-    margin-bottom: 30px;
+    margin-bottom: var(--espacio-grande);
+}
+
+caption {
+    font-family: var(--fuente-titulos);
+    font-weight: var(--peso-titulos);
+    margin-bottom: var(--espacio-mediano);
 }
 
 th, td {
-    border: 1px solid gray;
-    padding: 12px;
+    border: 1px solid var(--gris-asfalto);
+    padding: var(--espacio-mediano);
     text-align: center;
 }
 
 thead {
-    background-color: darkgreen;
-    color: white;
-}
-
-caption {
-    font-size: 20px;
-    font-weight: bold;
-    margin-bottom: 15px;
+    background-color: var(--verde-ruta);
+    color: var(--blanco);
 }
 
 tbody th {
-    background-color: #f2f2f2;
+    background-color: var(--crema);
+}
+
+tbody td {
+    background-color: var(--blanco);
 }
 
 nav {
@@ -469,4 +511,173 @@ footer a {
 .formulario-reserva button:focus {
     outline: 3px solid green;
     outline-offset: 3px;
+}
+
+/* =========================
+   FORMULARIO DE RESERVAS
+========================= */
+
+.formulario-reserva {
+    width: 100%;
+    max-width: 45rem;
+    margin: var(--espacio-grande) auto;
+    padding: var(--espacio-mediano);
+}
+
+/* Grupos del formulario */
+
+.formulario-reserva fieldset {
+    min-width: 0;
+    padding: var(--espacio-mediano);
+    margin-bottom: var(--espacio-grande);
+    border: 1px solid var(--gris-asfalto);
+    border-radius: var(--espacio-pequeno);
+}
+
+/* Títulos de los grupos */
+
+.formulario-reserva legend {
+    color: var(--verde-ruta);
+    font-weight: var(--peso-medio);
+    padding: var(--espacio-pequeno);
+}
+
+/* Etiquetas */
+
+.formulario-reserva label {
+    display: block;
+    margin-top: var(--espacio-mediano);
+    margin-bottom: var(--espacio-pequeno);
+}
+
+/* Campos del formulario */
+
+.formulario-reserva input,
+.formulario-reserva select,
+.formulario-reserva textarea {
+    display: block;
+    width: 100%;
+    padding: var(--espacio-pequeno);
+    font-family: var(--fuente-textos);
+    background-color: var(--blanco);
+    color: var(--azul-noche);
+    border: 1px solid var(--gris-asfalto);
+    border-radius: var(--espacio-pequeno);
+}
+
+/* Radio y checkbox */
+
+.formulario-reserva input[type="radio"],
+.formulario-reserva input[type="checkbox"] {
+    display: inline-block;
+    width: auto;
+    accent-color: var(--verde-ruta);
+}
+
+/* Etiquetas de radio y checkbox */
+
+.formulario-reserva input[type="radio"] + label,
+.formulario-reserva input[type="checkbox"] + label {
+    display: inline-block;
+    margin-right: var(--espacio-mediano);
+}
+
+/* Hover de los campos */
+
+.formulario-reserva input:hover,
+.formulario-reserva select:hover,
+.formulario-reserva textarea:hover {
+    border-color: var(--verde-ruta);
+}
+
+/* Focus de los campos */
+
+.formulario-reserva input:focus,
+.formulario-reserva select:focus,
+.formulario-reserva textarea:focus {
+    outline: 0.1875rem solid var(--verde-ruta);
+    outline-offset: 0.1875rem;
+    border-color: var(--verde-ruta);
+}
+
+/* Botón de envío */
+
+.formulario-reserva button {
+    display: block;
+    width: 100%;
+    padding: var(--espacio-mediano);
+    margin-top: var(--espacio-mediano);
+    background-color: var(--verde-ruta);
+    color: var(--blanco);
+    font-family: var(--fuente-textos);
+    font-weight: var(--peso-medio);
+    border: none;
+    border-radius: var(--espacio-pequeno);
+    cursor: pointer;
+}
+
+/* Hover del botón */
+
+.formulario-reserva button:hover {
+    background-color: var(--naranja-pedal);
+    color: var(--azul-noche);
+}
+
+/* Focus del botón */
+
+.formulario-reserva button:focus {
+    outline: 0.1875rem solid var(--azul-noche);
+    outline-offset: 0.25rem;
+}
+
+/* =========================
+   MENÚ DE NAVEGACIÓN
+   MINIRETO 11
+========================= */
+
+#menu {
+    display: block;
+    list-style: none;
+    text-align: center;
+    padding: var(--espacio-mediano);
+    margin: 0;
+}
+
+#menu li {
+    display: inline-block;
+    margin: var(--espacio-pequeno);
+}
+
+#menu a {
+    display: inline-block;
+    padding: var(--espacio-pequeno) var(--espacio-mediano);
+    color: var(--blanco);
+    background-color: var(--azul-noche);
+    text-decoration: none;
+    border-radius: var(--espacio-pequeno);
+}
+
+/* Página actual */
+
+#menu a.activo {
+    background-color: var(--naranja-pedal);
+    color: var(--azul-noche);
+    text-decoration: underline;
+}
+
+/* Estado hover */
+
+#menu a:hover {
+    background-color: var(--crema);
+    color: var(--azul-noche);
+    text-decoration: underline;
+}
+
+/* Estado focus */
+
+#menu a:focus {
+    background-color: var(--crema);
+    color: var(--azul-noche);
+    outline: 0.1875rem solid var(--blanco);
+    outline-offset: 0.1875rem;
 }
